@@ -1,3 +1,11 @@
+December 28th 2026
+
+- Added Cathnoquey Dwarf Palm                           (Asylum, Vohki, Argenta)
+- Added Keptu Quey lower class exterior set             (Vohki, Argenta)
+- Added Padomaic and Akaviri alcoholic beverages        (Argenta)
+- Added De_R canopy beds                                (Overseer)
+- Added downwards cave trap hole (mold/OMC/GC)          (Trav)
+
 December 6th 2026
 
 - Added T_Imp_DngCrypt2 pieces                          (trav)
